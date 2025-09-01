@@ -1,0 +1,124 @@
+/*Configurações gerais*/
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container {
+    margin: 0px;
+}
+
+/*Configurações de menu*/
+header {
+    background-color: var(--background-card);
+    padding: 0vw 5vw;
+    border-bottom: 100px solid var(--text);
+    transition: background-color 0.3s ease;
+}
+
+header a {
+    font-size: 18px;
+    color: var(--text);
+}
+
+.change-theme-button {
+    background: #000000;
+    border: none;
+    font-size: 28px;   /* aumenta o tamanho do ícone */
+    cursor: pointer;
+    padding: 8px 12px; /* mais área de clique */
+    transition: transform 0.2s ease;
+}
+
+.change-theme-button:hover {
+    transform: scale(1.2); /* dá um leve zoom no hover */
+}
+
+.divisor {
+	width: 1px;
+	background: var(--text);
+	margin: 12px 15px;
+}
+
+:root {
+  --text: #424242;
+  --title: #2d2d2d;
+  --background-items: #B2ABF2;
+  --background: #4C243B;
+  --text-light: #8B786D;
+  --title-light: #ffffff;
+  --background-card: #fff;
+  --background-dark: rgb(21, 32, 43);
+  --dark-items: rgba(29, 161, 242, 0.1);
+  --card-dark: rgb(37, 51, 65);
+}
+
+
+/*Configurações do main*/
+#media {
+    background-color: var(--background-items);
+    height: 100%;
+    transition: background-color 0.3s ease;
+}
+
+#media .texto h1, h2 {
+    padding: 12px;
+    text-align: center;
+    color: var(--title);
+}
+
+#media p {
+    text-align: center;
+    color: var(--text);
+}
+
+#media .texto {
+    width: 100vw;
+    text-indent: 10px;
+    font-size: 17px;
+}
+
+/*Configurações do rodapé*/
+footer {
+    background-color: var(--background-card);
+    height: 100%;
+    color: var(--text);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+footer h1 {
+    font-size: 20px;
+    text-align: center;
+    padding-top: 10px;
+    margin-bottom: 16px;
+    color: var(--title);
+}
+
+footer p {
+    text-align: center;
+    margin: 0px;
+    color: var(--text);
+}
+
+footer .social {
+    padding: 30px;
+}
+
+/* Responsividade */
+@media (max-width:768px) {
+    .divisor { display: none; }
+    #navbarNav { height: 179px; text-align: center; width: 100%; }
+    header a { padding-left: 30px; }
+    header button { margin-right: 30px; }
+    ul li { border-bottom: 1px solid var(--text); width: 100%; }
+    .borda { border-top: 1px solid var(--text); margin-top: 10px; }
+    .navbar { padding-left: 0px; padding-right: 0px; }
+    header { padding-left: 0px; padding-right: 0px; }
+    .contato { margin-right: 5px; }
+}

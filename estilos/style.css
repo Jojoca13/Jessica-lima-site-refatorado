@@ -1,0 +1,234 @@
+/* Configurações gerais*/
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container {
+    margin: 0px;
+}
+
+/* Configurações de menu*/
+
+header {
+    background-color: var(--background-card);
+    padding: 0vw 5vw;
+    transition: background-color 0.3s ease;
+}
+
+header a {
+    font-size: 18px;
+    color: var(--text);
+}
+
+.change-theme-button {
+    background: #000000;
+    border: none;
+    font-size: 28px;   /* aumenta o tamanho do ícone */
+    cursor: pointer;
+    padding: 8px 12px; /* mais área de clique */
+    transition: transform 0.2s ease;
+}
+
+.change-theme-button:hover {
+    transform: scale(1.2); /* dá um leve zoom no hover */
+}
+
+.divisor {
+	width: 1px;
+	background: var(--text);
+	margin: 12px 15px;
+}
+
+/* Variáveis de tema */
+:root {
+  --text: #ffffff;
+  --title: #2d2d2d;
+  --background-items: #774c4c;
+  --background: #4C243B;
+  --text-light: #8B786D;
+  --title-light: #dfd5d5;
+  --background-card: #8b114a;
+  --background-dark: #15202b;
+  --dark-items: #1da1f21a;
+  --card-dark: rgb(37, 51, 65);
+}
+
+/* Configurações sobre*/
+#sobre {
+    background-color: var(--background-items);
+    height: 100%;
+    padding: 10px 10vw;
+    transition: background-color 0.3s ease;
+}
+
+#sobre img {
+    width: 250px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 50%;
+    position: relative;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#sobre h1 {
+    text-align: center;
+    color: var(--title);
+}
+
+#sobre .texto {
+    align-self: center;
+    text-indent: 10px;
+    font-size: 17px;
+    text-align: justify;
+}
+
+/* Configurações Maquiagem*/
+#maquiagem {
+    background-color: var(--background-card);
+    height: 100%;
+    padding: 10px 10vw;
+    transition: background-color 0.3s ease;
+}
+
+#maquiagem img {
+    width: 250px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 50%;
+    position: relative;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#maquiagem .texto {
+    text-indent: 10px;
+    font-size: 17px;
+    text-align: justify;
+    align-self: center;
+    color: var(--text);
+}
+
+#maquiagem h1 {
+    text-align: center;
+    color: var(--title);
+}
+
+#maquiagem a {
+    display: inline;
+    text-decoration: none;
+    font-size: 15px;
+    color: var(--title-light);
+}
+
+/* Configurações media*/
+#midia {
+    background-color: var(--background-items);
+    height: 100%;
+    padding: 10px 10vw;
+    transition: background-color 0.3s ease;
+}
+
+#midia img {
+    width: 250px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 50%;
+    position: relative;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#midia .texto {
+    align-self: center;
+    text-indent: 10px;
+    font-size: 17px;
+    text-align: justify;
+    color: var(--text);
+}
+
+#midia h1 {
+    text-align: center;
+    color: var(--title);
+}
+
+#midia a {
+    display: inline;
+    text-decoration: none;
+    font-size: 15px;
+    color: var(--title-light);
+}
+
+/* Configurações de rodapé*/
+footer {
+    background-color: var(--background-card);
+    height: 100%;
+    color: var(--text);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+footer h1 {
+    font-size: 20px;
+    text-align: center;
+    padding-top: 10px;
+    margin-bottom: 16px;
+    color: var(--title);
+}
+
+footer p {
+    text-align: center;
+    margin: 0px;
+    color: var(--text);
+}
+
+footer .social {
+    padding: 30px;
+}
+
+/* Configurações de media screen */
+@media (max-width:768px) {
+    .divisor {
+        display: none;
+    }
+    #navbarNav {
+        height: 179px;
+        text-align: center;
+        width: 100%;
+    }
+    header a {
+        padding-left: 30px;
+    }
+    header button {
+        margin-right: 30px;
+    }
+    ul li {
+        border-bottom: 1px solid var(--text);
+        width: 100%;
+    }
+    .borda {
+        border-top: 1px solid var(--text);
+        margin-top: 10px;
+    }
+    .navbar {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+    header {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+    .contato {
+        margin-right: 5px;
+    }
+}
